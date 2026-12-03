@@ -1,1 +1,0 @@
-Browser model assets.
